@@ -1,0 +1,97 @@
+{
+  "rutas": [
+    {
+      "id": 1,
+      "destino": "Matarani",
+      "paradero": "Óvalo de Mollendo",
+      "frecuencia": "Cada 15 min",
+      "horario": "05:30 AM - 09:30 PM",
+      "estado": "Flujo normal",
+      "alerta": false,
+      "vehiculos": [
+        {
+          "id": "v1",
+          "tipo": "Auto Colectivo",
+          "placa": "V3K-412",
+          "salida": "Sale en 8 min",
+          "etiqueta": "Próximo",
+          "capacidad": 4,
+          "ocupados": [2],
+          "precio": 4.0
+        },
+        {
+          "id": "v2",
+          "tipo": "Minivan",
+          "placa": "Z5M-340",
+          "salida": "Sale 06:30 PM",
+          "etiqueta": "Programado",
+          "capacidad": 14,
+          "ocupados": [1, 2, 3, 6, 7, 10],
+          "precio": 3.5
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "destino": "Cocachacra",
+      "paradero": "Óvalo de Mollendo",
+      "frecuencia": "Cada 20 min",
+      "horario": "05:45 AM - 08:45 PM",
+      "estado": "Hora punta: suele ir llena",
+      "alerta": true,
+      "vehiculos": [
+        {
+          "id": "v3",
+          "tipo": "Auto Colectivo",
+          "placa": "V3K-413",
+          "salida": "Sale en 8 min",
+          "etiqueta": "Próximo",
+          "capacidad": 4,
+          "ocupados": [2, 3],
+          "precio": 5.0
+        },
+        {
+          "id": "v4",
+          "tipo": "Minivan",
+          "placa": "Z5M-901",
+          "salida": "Sale 07:00 PM",
+          "etiqueta": "Programado",
+          "capacidad": 14,
+          "ocupados": [1, 2, 3, 4, 5, 8, 9, 11, 12],
+          "precio": 4.5
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "destino": "Punta de Bombón",
+      "paradero": "Terminal de Mollendo",
+      "frecuencia": "Cada 30 min",
+      "horario": "06:00 AM - 08:00 PM",
+      "estado": "Flujo normal",
+      "alerta": false,
+      "vehiculos": [
+        {
+          "id": "v5",
+          "tipo": "Auto Colectivo",
+          "placa": "A7B-228",
+          "salida": "Sale en 15 min",
+          "etiqueta": "Próximo",
+          "capacidad": 4,
+          "ocupados": [1],
+          "precio": 6.0
+        },
+        {
+          "id": "v6",
+          "tipo": "Minivan",
+          "placa": "Z8P-115",
+          "salida": "Sale 05:30 PM",
+          "etiqueta": "Programado",
+          "capacidad": 14,
+          "ocupados": [3, 4, 5],
+          "precio": 5.5
+        }
+      ]
+    }
+  ]
+}
