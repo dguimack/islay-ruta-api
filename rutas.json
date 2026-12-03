@@ -16,7 +16,9 @@
           "salida": "Sale en 8 min",
           "etiqueta": "Próximo",
           "capacidad": 4,
-          "ocupados": [2],
+          "ocupados": [
+            2
+          ],
           "precio": 4.0
         },
         {
@@ -26,7 +28,14 @@
           "salida": "Sale 06:30 PM",
           "etiqueta": "Programado",
           "capacidad": 14,
-          "ocupados": [1, 2, 3, 6, 7, 10],
+          "ocupados": [
+            1,
+            2,
+            3,
+            6,
+            7,
+            10
+          ],
           "precio": 3.5
         }
       ]
@@ -47,7 +56,10 @@
           "salida": "Sale en 8 min",
           "etiqueta": "Próximo",
           "capacidad": 4,
-          "ocupados": [2, 3],
+          "ocupados": [
+            2,
+            3
+          ],
           "precio": 5.0
         },
         {
@@ -57,7 +69,17 @@
           "salida": "Sale 07:00 PM",
           "etiqueta": "Programado",
           "capacidad": 14,
-          "ocupados": [1, 2, 3, 4, 5, 8, 9, 11, 12],
+          "ocupados": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            8,
+            9,
+            11,
+            12
+          ],
           "precio": 4.5
         }
       ]
@@ -78,7 +100,9 @@
           "salida": "Sale en 15 min",
           "etiqueta": "Próximo",
           "capacidad": 4,
-          "ocupados": [1],
+          "ocupados": [
+            1
+          ],
           "precio": 6.0
         },
         {
@@ -88,8 +112,134 @@
           "salida": "Sale 05:30 PM",
           "etiqueta": "Programado",
           "capacidad": 14,
-          "ocupados": [3, 4, 5],
+          "ocupados": [
+            3,
+            4,
+            5
+          ],
           "precio": 5.5
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "destino": "Dean Valdivia",
+      "paradero": "Óvalo de Mollendo",
+      "frecuencia": "Cada 20 min",
+      "horario": "05:30 AM - 08:30 PM",
+      "estado": "Flujo normal",
+      "alerta": false,
+      "vehiculos": [
+        {
+          "id": "v7a",
+          "tipo": "Auto Colectivo",
+          "placa": "B4D-120",
+          "salida": "Sale en 10 min",
+          "etiqueta": "Próximo",
+          "capacidad": 4,
+          "ocupados": [
+            3
+          ],
+          "precio": 3.5
+        },
+        {
+          "id": "v7b",
+          "tipo": "Minivan",
+          "placa": "Z2D-455",
+          "salida": "Sale 05:45 PM",
+          "etiqueta": "Programado",
+          "capacidad": 14,
+          "ocupados": [
+            1,
+            2,
+            6,
+            7
+          ],
+          "precio": 3.0
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "destino": "Mejía",
+      "paradero": "Óvalo de Mollendo",
+      "frecuencia": "Cada 25 min",
+      "horario": "05:45 AM - 08:15 PM",
+      "estado": "Flujo normal",
+      "alerta": false,
+      "vehiculos": [
+        {
+          "id": "v8a",
+          "tipo": "Auto Colectivo",
+          "placa": "C6M-077",
+          "salida": "Sale en 12 min",
+          "etiqueta": "Próximo",
+          "capacidad": 4,
+          "ocupados": [
+            1,
+            4
+          ],
+          "precio": 3.0
+        },
+        {
+          "id": "v8b",
+          "tipo": "Minivan",
+          "placa": "Z9M-312",
+          "salida": "Sale 06:15 PM",
+          "etiqueta": "Programado",
+          "capacidad": 14,
+          "ocupados": [
+            2,
+            3,
+            4,
+            9,
+            10
+          ],
+          "precio": 2.5
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "destino": "La Curva",
+      "paradero": "Terminal de Mollendo",
+      "frecuencia": "Cada 30 min",
+      "horario": "06:00 AM - 08:00 PM",
+      "estado": "Hora punta: suele ir llena",
+      "alerta": true,
+      "vehiculos": [
+        {
+          "id": "v9a",
+          "tipo": "Auto Colectivo",
+          "placa": "D8L-903",
+          "salida": "Sale en 7 min",
+          "etiqueta": "Próximo",
+          "capacidad": 4,
+          "ocupados": [
+            2,
+            3
+          ],
+          "precio": 4.0
+        },
+        {
+          "id": "v9b",
+          "tipo": "Minivan",
+          "placa": "Z4L-218",
+          "salida": "Sale 06:00 PM",
+          "etiqueta": "Programado",
+          "capacidad": 14,
+          "ocupados": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            8,
+            9,
+            12
+          ],
+          "precio": 3.5
         }
       ]
     }
